@@ -1,8 +1,8 @@
 {
-  "month": "2026년 12월",
+  "month": "2026년 1월",
   "lessonCount": 20,
   "price": 300000,
-  "calendar": "assets/calendar-1795218600498-3afc13-December_Calendar.png",
+  "calendar": "assets/calendar-1797926275925-202f5f-January_Calendar.png",
   "youtube": "https://www.youtube.com/watch?v=DRJdw-KDM48&t=20s",
   "instagram": "https://ig.me/m/cheongju_ryan",
   "samples": [
@@ -36,7 +36,7 @@
     {
       "name": "C반",
       "time": "오전 10:20–10:50",
-      "available": false
+      "available": true
     },
     {
       "name": "L반",
